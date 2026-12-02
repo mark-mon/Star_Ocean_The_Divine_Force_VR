@@ -67,6 +67,7 @@ changed in the settings menu. The most useful ones:
 - **Nothing in the headset:** check that your runtime (SteamVR or Virtual Desktop) is running and is the active OpenXR runtime. Then look in `so6vr.log`.
 - **Low frame rate:** lower `RenderScale` (for example 0.8), or turn on `Foveation = Fixed`.
 - **Blurry HUD or menus:** set `Foveation = Off` (the default) or lower `FoveationStrength`.
+- **Jitter turning head** set AA to medium in game settings not high.
 - **Image too soft:** try `TaaJitter = 0.5`, `Sharpen = 0.3`, or `TAA = false`.
 - **Reporting a problem:** please attach `so6vr.log`, and for crashes the game's `SO6.crash.*` files.
 
